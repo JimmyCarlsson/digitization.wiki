@@ -18,3 +18,9 @@ If less amount (amount of sharpening) is needed, the following also seems to wor
 ![Before im command](https://raw.githubusercontent.com/JimmyCarlsson/digitization/master/im-tests/rasterized/before2.jpg)
 ## After
 ![After im command](https://raw.githubusercontent.com/JimmyCarlsson/digitization/master/im-tests/rasterized/after2.jpg)
+
+# Check if an image is greyscale or color
+
+```
+    convert image.tif -colorspace HSL -channel g -separate +channel -format "%[fx:mean]" info:
+```
